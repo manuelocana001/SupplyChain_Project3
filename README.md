@@ -10,9 +10,31 @@ cost savings opportunities and optimize carrier-lane allocation for 2023.
 - **Tableau Public** — 2 interactive dashboards
 - **GitHub** — Version control & portfolio
 
-## 📊 Dashboards
-- [Operations Dashboard](https://public.tableau.com/app/profile/manuel.ramirez3002/viz/SupplyChain_Project3_Logistics)
-- [Finance Dashboard](https://public.tableau.com/app/profile/manuel.ramirez3002/viz/SupplyChain_Project3_Logistics)
+## 📊 Deliverables
+
+### Dual-Dashboard Solution
+
+**[Finance Dashboard - Cost Analysis](https://public.tableau.com/app/profile/manuel.ramirez3002/viz/FinanceDashboard-LogisticsCost/Dashboard1)**
+
+Designed for finance team leadership to track spending and identify cost-saving opportunities:
+- **KPI Cards:** 10,000 shipments, $83,869 total cost, $5,246 in overcharges (6.3% of spend)
+- **Cost by Carrier:** FedEx highest spend, USPS most cost-effective
+- **Overcharges by Quarter:** Q4 spike to $2,048 (nearly double other quarters) - negotiate surcharge caps
+- **Cost Trend Analysis:** Monthly spend patterns across 4 carriers over 12 months
+
+**[Operations Dashboard - Delivery Performance](https://public.tableau.com/app/profile/manuel.ramirez3002/viz/OperationsDashboard-DeliveryPerformance/Dashboard2)**
+
+Designed for operations team to monitor service quality and carrier performance:
+- **KPI Cards:** 83% average on-time delivery, 142 damaged shipments
+- **OTD% by Carrier:** FedEx leads at 88%, USPS worst at 74% (avoid in Q4)
+- **Carrier Scorecard:** Comprehensive ranking table with OTD%, cost, and damage metrics
+- **Damage by Category:** Apparel and Electronics show highest damage rates (1.8%)
+
+### Key Insights
+- **$5,246 overcharge recovery opportunity** (6.3% of total spend)
+- **Q4 surcharge management:** Overcharges double in Q4 - negotiate annual caps with carriers
+- **Carrier optimization:** FedEx expensive but reliable (88% OTD), USPS cheap but unreliable (74% OTD)
+- **Category-specific routing:** Route Medical Supplies and Apparel through lower-damage carriers
 
 ## 🔍 Key Findings
 - **$83,868** total shipping spend in 2023
